@@ -3,7 +3,7 @@
 chcp 65001 >nul
 setlocal
 
-set "ZIP_FILE=%USERPROFILE%\Desktop\Krita_Backup.zip"
+set "ZIP_FILE=%~dp0%\Krita_Backup.zip"
 set "RESTORE_DIR=%TEMP%\Krita_Restore_%RANDOM%"
 
 echo ========================================

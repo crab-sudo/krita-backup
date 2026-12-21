@@ -4,7 +4,7 @@ chcp 65001 >nul
 setlocal
 
 set "BACKUP_DIR=%USERPROFILE%\Desktop\Krita_Backup"
-set "ZIP_FILE=%USERPROFILE%\Desktop\Krita_Backup.zip"
+set "ZIP_FILE=%~dp0%\Krita_Backup.zip"
 
 echo ========================================
 echo          KRITA CONFIG BACKUP
